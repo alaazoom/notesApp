@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1031746373860",
+    "project_id": "mynewnotesapp-86624",
+    "storage_bucket": "mynewnotesapp-86624.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031746373860:android:1df9369593fda34247c4f1",
+        "android_client_info": {
+          "package_name": "com.example.myprettynotesapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1031746373860-bmpibpl761mnk3sqhckk97m8eb2427u9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.myprettynotesapp",
+            "certificate_hash": "c0519683f6787ad0d4febff888631464e5e5766e"
+          }
+        },
+        {
+          "client_id": "1031746373860-had37vptkkfn318kfbfjnct408ccvud1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4VeL1XeIODCmEuJr9rp8ZIgDd-OMKffM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1031746373860-had37vptkkfn318kfbfjnct408ccvud1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1031746373860-0ueuuuf250b6n024tbnfrqu391tqmipc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myprettynotesapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
