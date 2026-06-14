@@ -1,5 +1,5 @@
 
-![Task Manager Banner](images/mo4.jpg)
+![Task Manager Banner](mo4.jpg)
 
 📝 Notes App
 
