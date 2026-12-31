@@ -1,63 +1,38 @@
+# Notes
 
-![Task Manager Banner](mo4.jpg)
+A notes app where every user signs in with Google and gets their own notes, stored in Firestore and updated live.
 
-📝 Notes App
+![Notes app screens](mo4.jpg)
 
-A simple and lightweight Notes App built with Flutter and Hive for fast and offline local data storage.
+## Features
 
-🚀 Features
-Create new notes easily
-Edit existing notes
-Delete notes
-Fast local storage using Hive
-Simple and clean UI
-Fully offline support
-🛠️ Tech Stack
-Flutter 💙
-Dart
-Hive (Local Database)
-Hive Flutter
-Path Provider
-📦 Installation & Setup
-1. Clone the repository
-git clone https://github.com/your-username/notes_app.git
-cd notes_app
-2. Install dependencies
-flutter pub get
-3. Generate Hive adapters (if used)
-flutter packages pub run build_runner build
-4. Run the app
-flutter run
-📁 Project Structure
-lib/
-│
-├── models/        # Data models (Note Model)
-├── screens/       # App screens (UI pages)
-├── widgets/       # Reusable UI components
-├── services/      # Hive database logic
-└── main.dart      # App entry point
-💾 Database (Hive)
+- Google sign in and sign out
+- A note holds a title, a body, a date and a colour card image
+- Notes are stored per user in Firestore and filtered by the signed-in email
+- The list updates live through a Firestore stream, so a new note appears without a refresh
+- Add, edit and delete a note, with confirmation dialogs
+- Empty state screen when the user has no notes yet
 
-The app uses Hive for local storage.
+## How it is built
 
-var box = await Hive.openBox('notesBox');
+    lib/
+    ├── main.dart
+    ├── IntroScreen.dart    # intro and Google sign in
+    ├── NotesScreen.dart    # the notes grid, reading a Firestore stream
+    ├── addNote.dart        # add a note
+    ├── editNote.dart       # edit a note
+    ├── myText.dart         # shared text widget
+    └── firebase_options.dart
 
-Each note typically contains:
+## Stack
 
-Title
-Content
-Date
-📌 Future Improvements
-Add note categories/tags
-Implement search functionality 🔍
-Cloud sync using Firebase
-Dark mode support 🌙
-Reminders for notes
-🤝 Contributing
+Flutter, Dart, Firebase Auth with Google sign in, Cloud Firestore, `flutter_screenutil`, `awesome_dialog`.
 
-Contributions are welcome!
-Feel free to open an issue or submit a pull request.
+## Running it
 
-📄 License
+    git clone https://github.com/alaazoom/notesApp.git
+    cd notesApp
+    flutter pub get
+    flutter run
 
-This project is open-source and available for personal and educational use.
+The Firebase configuration is included so the app runs as published. For your own copy, create a Firebase project, enable Google sign in and Firestore, then replace `firebase_options.dart` and `google-services.json`.
